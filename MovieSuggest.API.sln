@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieSuggest.API", "MovieSuggest.API\MovieSuggest.API.csproj", "{ACDBA964-5AFF-4CE7-A736-16341FF12EC4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ACDBA964-5AFF-4CE7-A736-16341FF12EC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACDBA964-5AFF-4CE7-A736-16341FF12EC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACDBA964-5AFF-4CE7-A736-16341FF12EC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACDBA964-5AFF-4CE7-A736-16341FF12EC4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B88F6EA1-E98E-43A6-91E3-7F5DFD5B69D0}
+	EndGlobalSection
+EndGlobal
